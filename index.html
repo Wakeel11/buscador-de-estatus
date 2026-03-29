@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador de Estatus 2026 | Consulta de Becas Benito Juárez</title>
+    <meta name="description" content="Guía completa del Buscador de Estatus para consultar becas, pagos y depósitos. Aprende cómo ingresar tu CURP y verificar tu padrón de beneficiarios.">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700&family=Montserrat:wght@800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --mex-green: #13322b;
+            --mex-gold: #9f2241;
+            --mex-gold-light: #bc955c;
+            --light-bg: #f8f9fa;
+            --white: #ffffff;
+            --text-dark: #2d3436;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--white); color: var(--text-dark); line-height: 1.8; }
+        
+        .container { max-width: 1240px; margin: 0 auto; padding: 0 40px; }
+
+        /* Navigation Header */
+        nav { background: var(--white); height: 100px; display: flex; align-items: center; border-bottom: 4px solid var(--mex-gold); position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+        .nav-inner { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+        .logo { font-family: 'Montserrat'; font-size: 1.6rem; color: var(--mex-green); text-decoration: none; font-weight: 800; text-transform: uppercase; }
+        
+        .nav-links { display: flex; gap: 15px; list-style: none; }
+        .nav-links a { text-decoration: none; color: var(--text-dark); font-weight: 700; font-size: 0.85rem; text-transform: uppercase; padding: 10px 15px; border-radius: 5px; transition: 0.3s; }
+        .nav-links a:hover { background: var(--mex-green); color: white; }
+        .cta-header { background: var(--mex-gold) !important; color: white !important; }
+
+        /* Hero Section */
+        .hero { padding: 100px 0; background: var(--light-bg); border-bottom: 1px solid #eee; text-align: center; }
+        .hero h1 { font-family: 'Montserrat'; font-size: 3.2rem; color: var(--mex-green); margin-bottom: 20px; line-height: 1.1; }
+        .hero h1 span { color: var(--mex-gold); }
+        .hero p { font-size: 1.3rem; max-width: 850px; margin: 0 auto 40px; color: #636e72; }
+        
+        .btn-main { background: var(--mex-green); color: white; padding: 20px 50px; text-decoration: none; font-weight: 800; border-radius: 8px; display: inline-block; font-size: 1.3rem; transition: 0.3s; width: 100%; max-width: 450px; box-shadow: 0 10px 20px rgba(19, 50, 43, 0.2); }
+        .btn-main:hover { background: var(--mex-gold); transform: translateY(-3px); box-shadow: 0 15px 30px rgba(159, 34, 65, 0.3); }
+
+        /* Content Section */
+        .content-section { padding: 80px 0; }
+        .content-section h2 { font-family: 'Montserrat'; font-size: 2.4rem; color: var(--mex-green); margin-bottom: 30px; border-bottom: 4px solid var(--mex-gold-light); display: inline-block; padding-bottom: 10px; }
+        .content-section h3 { font-family: 'Montserrat'; font-size: 1.8rem; color: var(--mex-gold); margin: 50px 0 20px; }
+        .content-section p { margin-bottom: 25px; font-size: 1.15rem; text-align: justify; color: #333; }
+        
+        .featured-image { width: 100%; border-radius: 20px; margin: 45px 0; box-shadow: 0 20px 40px rgba(0,0,0,0.12); border: 1px solid #eee; }
+
+        .context-link { color: var(--mex-gold); text-decoration: underline; font-weight: 700; transition: 0.2s; }
+        .context-link:hover { color: var(--mex-green); }
+
+        /* Callout Box */
+        .callout { background: #f1f2f6; border-radius: 15px; padding: 40px; margin: 60px 0; border-right: 8px solid var(--mex-green); }
+        .callout h4 { font-family: 'Montserrat'; color: var(--mex-green); margin-bottom: 15px; font-size: 1.4rem; }
+
+        /* Footer */
+        footer { background: var(--mex-green); color: #ecf0f1; padding: 80px 0 40px; }
+        .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 50px; }
+        .footer-col h4 { font-family: 'Montserrat'; color: var(--mex-gold-light); margin-bottom: 25px; font-size: 1.1rem; text-transform: uppercase; }
+        .footer-col ul { list-style: none; }
+        .footer-col li { margin-bottom: 12px; }
+        .footer-col a { color: #bdc3c7; text-decoration: none; font-size: 0.95rem; transition: 0.2s; }
+        .footer-col a:hover { color: white; padding-left: 5px; }
+
+        .copyright { text-align: center; margin-top: 60px; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.85rem; color: #95a5a6; }
+
+        @media (max-width: 992px) {
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+            .nav-links { display: none; }
+            .hero h1 { font-size: 2.4rem; }
+            .container { padding: 0 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="container nav-inner">
+        <a href="https://buscadordeestat.mx/" class="logo">BUSCADOR DE ESTATUS</a>
+        <ul class="nav-links">
+            <li><a href="https://buscadordeestat.mx/curp/">CURP</a></li>
+            <li><a href="https://buscadordeestat.mx/becas-benito-juarez/">Becas Benito Juárez</a></li>
+            <li><a href="https://buscadordeestat.mx/calendario-de-pagos/">Calendario</a></li>
+            <li><a href="https://buscadordeestat.mx/contacto/">Contacto</a></li>
+            <li><a href="https://buscadordeestat.mx/" class="cta-header">Consultar Ahora</a></li>
+        </ul>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="container">
+        <h1>Buscador de Estatus 2026: Guía Oficial de Consulta</h1>
+        <p>Accede de forma segura para verificar el estado de tus Becas Benito Juárez, depósitos bancarios y fechas de entrega de tarjetas del Bienestar.</p>
+        <a href="https://buscadordeestat.mx/" class="btn-main">ACCEDER AL BUSCADOR OFICIAL</a>
+    </div>
+</header>
+
+<main class="content-section">
+    <div class="container">
+        <h2>Transparencia en tus apoyos con el Buscador de Estatus</h2>
+        <p>En el contexto actual de los programas sociales en México, el <a href="https://buscadordeestat.mx/" class="context-link">buscador de estatus</a> se ha consolidado como la vía más rápida y confiable para que los ciudadanos mantengan el control total sobre sus beneficios. Esta plataforma permite que, con un simple trámite digital, los estudiantes de nivel básico, media superior y superior puedan confirmar que su inscripción al padrón de beneficiarios ha sido procesada exitosamente por las autoridades federales.</p>
+
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=1200" class="featured-image" alt="Estudiantes universitarios usando laptops">
+
+        <h3>¿Cómo interpretar los resultados de tu consulta?</h3>
+        <p>Una vez que logras ingresar al portal oficial del buscador de estatus, te encontrarás con un semáforo informativo que define tu situación actual. Si tu resultado aparece en color verde con la leyenda "Activa", significa que eres un beneficiario vigente y que recibirás tus pagos de acuerdo con el calendario establecido. Por el contrario, si el sistema arroja una alerta de "Pendiente", es probable que exista alguna inconsistencia en tu documentación o que tu escuela aún no haya reportado tu reinscripción al sistema centralizado.</p>
+
+        <div class="callout">
+            <h4>Importancia de la Bancarización 2026</h4>
+            <p>Este año, el proceso de entrega de tarjetas del Banco del Bienestar es prioritario. A través de la consulta ciudadana, podrás ver la fecha exacta y la sede operativa donde te corresponde recoger tu plástico para poder cobrar sin intermediarios.</p>
+        </div>
+
+        <h3>Gestión de pagos y depósitos bimestrales</h3>
+        <p>El manejo de los recursos a través del <a href="https://buscadordeestat.mx/" class="context-link">buscador de estatus</a> facilita enormemente la planeación familiar. En la sección de emisión de pagos, el sistema detalla cada uno de los periodos liquidados, así como aquellos que están próximos a depositarse. Es vital recordar que los depósitos se realizan de forma gradual, por lo que ver una fecha asignada te da la seguridad de que el recurso llegará a tu cuenta de manera directa y segura.</p>
+
+        <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&q=80&w=1200" class="featured-image" alt="Persona usando cajero automático del bienestar">
+
+        <h3>Resolución de dudas y contacto directo</h3>
+        <p>Si al realizar tu búsqueda notas que la información no coincide con tu realidad académica, el mismo portal te ofrece las herramientas para levantar una aclaración. El sistema está diseñado para ser intuitivo, pero siempre se recomienda verificar que el CURP introducido sea el correcto y esté validado ante el Registro Nacional de Población (RENAPO). Mantener tus datos actualizados garantiza que el apoyo económico no se interrumpa durante todo el ciclo escolar vigente.</p>
+        
+        <p>Finalmente, te invitamos a navegar por las diferentes secciones de nuestra web principal para conocer más sobre las reglas de operación de las becas y los requisitos específicos para cada nivel educativo. La educación es la base del futuro, y estas herramientas digitales están aquí para asegurar que ningún estudiante pierda su oportunidad por falta de información.</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container footer-grid">
+        <div class="footer-col">
+            <h4 style="color:white;">BUSCADOR DE ESTATUS</h4>
+            <p style="font-size:0.85rem; line-height:1.6; color:#bdc3c7;">Portal informativo independiente sobre el sistema de becas y programas sociales en México para el ciclo 2026.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Trámites Populares</h4>
+            <ul>
+                <li><a href="https://buscadordeestat.mx/curp/">Consultar CURP</a></li>
+                <li><a href="https://buscadordeestat.mx/becas-benito-juarez/">Becas Benito Juárez</a></li>
+                <li><a href="https://buscadordeestat.mx/educacion-basica/">Educación Básica</a></li>
+                <li><a href="https://buscadordeestat.mx/media-superior/">Media Superior</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Información</h4>
+            <ul>
+                <li><a href="https://buscadordeestat.mx/calendario-de-pagos/">Calendario de Pagos</a></li>
+                <li><a href="https://buscadordeestat.mx/banco-del-bienestar/">Banco del Bienestar</a></li>
+                <li><a href="https://buscadordeestat.mx/sedes/">Sedes de Atención</a></li>
+                <li><a href="https://buscadordeestat.mx/preguntas-frecuentes/">Preguntas Frecuentes</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Legal y Soporte</h4>
+            <ul>
+                <li><a href="https://buscadordeestat.mx/aviso-de-privacidad/">Aviso de Privacidad</a></li>
+                <li><a href="https://buscadordeestat.mx/terminos-y-condiciones/">Términos y Condiciones</a></li>
+                <li><a href="https://buscadordeestat.mx/contacto/">Contacto</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="copyright">
+        © 2026 BuscadorDeEstat.mx - Todos los derechos reservados. Guía informativa sobre programas de becas.
+    </div>
+</footer>
+
+</body>
+</html>
